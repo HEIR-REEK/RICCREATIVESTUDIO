@@ -1,0 +1,437 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self' https://fonts.googleapis.com https://fonts.gstatic.com https://cdn.jsdelivr.net; script-src 'self' https://cdn.jsdelivr.net; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data:; connect-src 'self' https://api.emailjs.com; frame-src 'none';">
+  <title>Eric | Creative Designer & Developer</title>
+  <link rel="icon" type="image/png" href="./resources/riclogo2.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./index.css">
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+
+</head>
+<body>
+
+  <!-- ═══════════════════════════════════════
+       NAVBAR
+  ═══════════════════════════════════════ -->
+  <nav id="navbar">
+    <div class="navcontent">
+      <div class="logo-wrap">
+        <img src="./resources/riclogo2.png" alt="RIC" class="logo-ric-img"><span class="logo-studio">Creative Studio</span>
+      </div>
+
+      <ul class="navlinks">
+        <li><a href="#home"     class="nav-a active">Home</a></li>
+        <li><a href="#about"    class="nav-a">About</a></li>
+        <li><a href="#services" class="nav-a">Services</a></li>
+        <li><a href="#work"     class="nav-a">Work</a></li>
+        <li><a href="#contact"  class="nav-a">Contact</a></li>
+        <li> <a href="https://mkulimaai.web.app/" target="_blank" rel="noopener noreferrer" style="text-decoration: none !important; display: block;">
+  <div style="font-family: sans-serif; line-height: 1.2;">
+    <h1 style="margin: 0; color: white; font-size: 20px; font-weight: 800; font-style: italic; text-transform: uppercase; letter-spacing: -1px; display: flex; align-items: baseline;">
+      Mkulima 
+      <span style="color: #10b981; text-decoration: underline; text-underline-offset: 5px; text-decoration-thickness: 2px; margin-left: 6px;">
+        AI
+      </span>
+    </h1>
+    
+    <p style="margin: 2px 0 0 0; color: #6b7280; font-size: 9px; font-weight: 500; text-transform: uppercase; letter-spacing: 0.2em;">
+      Agronomy AI
+    </p>
+  </div>
+</a></li>
+      </ul>
+
+     <!-- <div class="auth">
+        <a href="/loginform/login.html"  class="btn-login">Login</a>
+        <a href="/signupform/signup.html" class="btn-signup">Sign Up</a>
+      </div> -->
+
+      <!-- Mobile hamburger -->
+      <button class="hamburger" id="hamburger" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile menu -->
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#home"     onclick="closeMobile()">Home</a>
+    <a href="#about"    onclick="closeMobile()">About</a>
+    <a href="#services" onclick="closeMobile()">Services</a>
+    <a href="#work"     onclick="closeMobile()">Work</a>
+    <a href="#contact"  onclick="closeMobile()">Contact</a>
+ <a href="https://mkulimaai.web.app/" target="_blank" rel="noopener noreferrer" style="text-decoration: none !important; display: block;">
+  <div style="font-family: sans-serif; line-height: 1.2;">
+    <h1 style="margin: 0; color: white; font-size: 20px; font-weight: 800; font-style: italic; text-transform: uppercase; letter-spacing: -1px; display: flex; align-items: baseline;">
+      Mkulima 
+      <span style="color: #10b981; text-decoration: underline; text-underline-offset: 5px; text-decoration-thickness: 2px; margin-left: 6px;">
+        AI
+      </span>
+    </h1>
+    
+    <p style="margin: 2px 0 0 0; color: #6b7280; font-size: 9px; font-weight: 500; text-transform: uppercase; letter-spacing: 0.2em;">
+      Agronomy AI
+    </p>
+  </div>
+</a>
+    <!--<div class="mobile-auth">
+      <a href="/loginform/login.html"  class="btn-login">Login</a>
+      <a href="/signupform/signup.html" class="btn-signup">Sign Up</a>
+    </div>-->
+  </div>
+
+  <!-- ═══════════════════════════════════════
+       HERO SECTION
+  ═══════════════════════════════════════ -->
+  <section class="hero" id="home">
+    <div class="hero-bg">
+      <div class="blob blob1"></div>
+      <div class="blob blob2"></div>
+      <div class="grain"></div>
+    </div>
+
+    <div class="hero-content">
+      <div class="hero-text">
+        <div class="tag-line">✦ Available for freelance work</div>
+        <h1 class="hero-title">
+          <span class="line1" id="typing-text">Hi, I'm Eric</span><br>
+          <span class="line2" id="typing-sub"></span>
+        </h1>
+        <p class="hero-desc">
+          I craft beautiful digital experiences — blending clean code with bold design to bring ideas to life.
+        </p>
+        <div class="hero-btns">
+          <a href="#work"    class="cta-primary">View My Work</a>
+          <a href="#contact" class="cta-secondary">Let's Talk →</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><span class="stat-n">3+</span><span class="stat-l">Years Exp.</span></div>
+          <div class="stat-divider"></div>
+          <div class="stat"><span class="stat-n">40+</span><span class="stat-l">Projects Done</span></div>
+          <div class="stat-divider"></div>
+          <div class="stat"><span class="stat-n">20+</span><span class="stat-l">Happy Clients</span></div>
+        </div>
+      </div>
+
+      <div class="hero-image-wrap">
+        <div class="image-ring"></div>
+        <div class="image-ring ring2"></div>
+        <img src="./resources/WhatsApp Image 2026-03-03 at 10.29.38 PM.jpeg" alt="Eric" class="hero-img">
+        <div class="floating-badge badge1">UI / UX</div>
+        <div class="floating-badge badge2">Dev</div>
+        <div class="floating-badge badge3">Creative</div>
+      </div>
+    </div>
+
+    <div class="scroll-hint">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════
+       ABOUT SECTION
+  ═══════════════════════════════════════ -->
+  <section class="about-section" id="about">
+    <div class="section-container">
+      <div class="section-label">— About Me</div>
+      <div class="about-grid">
+        <div class="about-left">
+          <div class="about-img-wrap">
+            <img src="./resources/WhatsApp Image 2026-03-03 at 10.29.38 PM.jpeg" alt="Eric" class="about-img">
+            <div class="about-img-accent"></div>
+          </div>
+        </div>
+        <div class="about-right">
+          <h2 class="section-title">Turning ideas into<br><em>remarkable experiences</em></h2>
+          <p class="about-para">
+            I'm Eric — a creative designer and developer based in Nyeri. I specialise in building visually striking, fast, and user-friendly digital products that leave a lasting impression.
+          </p>
+          <p class="about-para">
+            From crafting pixel-perfect interfaces to writing clean, scalable code — I bring both sides of the craft together in everything I build.
+          </p>
+          <div class="skills-wrap">
+            <div class="skill-pill">HTML & CSS</div>
+            <div class="skill-pill">JavaScript</div>
+            <div class="skill-pill">UI / UX Design</div>
+            <div class="skill-pill">Figma</div>
+            <div class="skill-pill">React</div>
+            <div class="skill-pill">Node.js</div>
+            <div class="skill-pill">Branding</div>
+            <div class="skill-pill">Motion Design</div>
+          </div>
+          <a href="#contact" class="cta-primary" style="margin-top:28px;display:inline-block">Hire Me</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════
+       SERVICES SECTION
+  ═══════════════════════════════════════ -->
+  <section class="services-section" id="services">
+    <div class="section-container">
+      <div class="section-label">— What I Do</div>
+      <h2 class="section-title centered">Services I Offer</h2>
+      <p class="section-sub">Everything you need to launch a stunning digital presence.</p>
+
+      <div class="services-grid">
+        <div class="service-card">
+          <div class="service-icon">🎨</div>
+          <h3>UI / UX Design</h3>
+          <p>Beautiful, intuitive interfaces designed with your users in mind. From wireframes to polished prototypes.</p>
+          <div class="service-tag">Design</div>
+        </div>
+        <div class="service-card featured">
+          <div class="service-icon">💻</div>
+          <h3>Web Development</h3>
+          <p>Clean, fast, responsive websites and web apps built with modern technologies that scale with your business.</p>
+          <div class="service-tag">Development</div>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">✦</div>
+          <h3>Brand Identity</h3>
+          <p>Logos, colour systems, and visual identities that make your brand unmistakable and memorable.</p>
+          <div class="service-tag">Branding</div>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">📱</div>
+          <h3>Mobile Design</h3>
+          <p>Pixel-perfect mobile interfaces that feel native, smooth, and delightful to use on any device.</p>
+          <div class="service-tag">Mobile</div>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">🚀</div>
+          <h3>Performance & SEO</h3>
+          <p>Optimised sites that load fast, rank higher, and convert visitors into clients.</p>
+          <div class="service-tag">Growth</div>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">🎬</div>
+          <h3>Motion & Animation</h3>
+          <p>Subtle animations and micro-interactions that make your product feel alive and premium.</p>
+          <div class="service-tag">Motion</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════
+       WORK / PORTFOLIO SECTION
+  ═══════════════════════════════════════ -->
+  <section class="work-section" id="work">
+    <div class="section-container">
+      <div class="section-label">— Portfolio</div>
+      <h2 class="section-title centered">Selected Work</h2>
+      <p class="section-sub">A few projects I'm proud of.</p>
+
+      <div class="work-grid">
+        <div class="work-card wide">
+          <div class="work-img-wrap" style="background:linear-gradient(150deg,hsl(240, 3%, 6%),hwb(160 25% 74%))">
+            <div class="work-placeholder"><img src="./resources/lengthlogo.png" alt=""></div>
+          </div>
+          <div class="work-info">
+            <div class="work-tags"><span>UI Design</span><span>Branding</span></div>
+            <h3>RIC Creative Studio — Brand Identity</h3>
+            <p>Complete brand system including logo, colour palette, typography, and digital assets.</p>
+            <a href="https://riccreativestudio-2664a.web.app" class="work-link">View Project →</a>
+          </div>
+        </div>
+
+        <div class="work-card">
+          <div class="work-img-wrap" style="background:linear-gradient(135deg,#0f2027,#203a43)">
+            <div class="work-placeholder">💻</div>
+          </div>
+          <div class="work-info">
+            <div class="work-tags"><span>Web Dev</span><span>React</span></div>
+            <h3>E-Commerce Dashboard</h3>
+            <p>Full-stack admin panel with real-time analytics and inventory management.</p>
+            <a href="#" class="work-link">View Project →</a>
+          </div>
+        </div>
+
+        <div class="work-card">
+          <div class="work-img-wrap" style="background:linear-gradient(150deg,hsl(240, 3%, 6%),hwb(160 25% 74%))">
+            <div class="work-placeholder">
+              <div style="font-family: sans-serif; line-height: 1.2;">
+    <h1 style="margin: 0; color: white; font-size: 20px; font-weight: 800; font-style: italic; text-transform: uppercase; letter-spacing: -1px; display: flex; align-items: baseline;">
+      Mkulima 
+      <span style="color: #10b981; text-decoration: underline; text-underline-offset: 5px; text-decoration-thickness: 2px; margin-left: 6px;">
+        AI
+      </span>
+    </h1>
+    
+    <p style="margin: 2px 0 0 0; color: #6b7280; font-size: 9px; font-weight: 500; text-transform: uppercase; letter-spacing: 0.2em;">
+      Agronomy AI
+    </p>
+  </div>
+            </div>
+          </div>
+          <div class="work-info">
+            <div class="work-tags"><span>Applications</span><span>UI/UX</span></div>
+            <h3>Mkulima AI </h3>
+            <p>AI-powered smart farming assistant </p>
+            <a href="https://mkulimaai.web.app/" class="work-link">View Project →</a>
+          </div>
+        </div>
+
+        <div class="work-card">
+          <div class="work-img-wrap" style="background:linear-gradient(135deg,#373b44,#4286f4)">
+            <div class="work-placeholder">🌐</div>
+          </div>
+          <div class="work-info">
+            <div class="work-tags"><span>Web Design</span><span>SEO</span></div>
+            <h3>Agency Landing Page</h3>
+            <p>High-converting landing page with animated sections and 95+ Lighthouse score.</p>
+            <a href="#" class="work-link">View Project →</a>
+          </div>
+        </div>
+
+        <div class="work-card">
+          <div class="work-img-wrap" style="background:linear-gradient(135deg,#1d2b64,#f8cdda)">
+            <div class="work-placeholder">✦</div>
+          </div>
+          <div class="work-info">
+            <div class="work-tags"><span>Branding</span><span>Print</span></div>
+            <h3>Restaurant Brand System</h3>
+            <p>Logo, menu design, packaging, and social media templates for a Nairobi restaurant.</p>
+            <a href="#" class="work-link">View Project →</a>
+          </div>
+        </div>
+        <div class="work-card wide">
+          <div class="work-img-wrap" style="background:linear-gradient(150deg,hsl(240, 3%, 6%),hwb(160 25% 74%))">
+            <div class="work-placeholder"><img src="./resources/icon.png" alt="" class="icon"></div>
+          </div>
+          <div class="work-info">
+            <div class="work-tags"><span>Application dev </span><span>flutter</span></div>
+          
+            <h3>Life-link emergency app — Emergency app </h3>
+            <p>Building reliable and user-friendly apps for emergency situations.</p>
+            <h3>About the app </h3>
+            <p>Provides instant access to help during emergencies, linking victims with responders and critical services.</p>
+            <a href="https://www.mediafire.com/file/7672gl9jqti3dhr/app-arm64-v8a-release.apk/file" class="work-link">📱 Download APK →</a><br>
+            <a href="https://www.mediafire.com/file/ro38045i8cfvtim/lifelink_emergency_setup.exe/file" class="work-link">💻 Download for Windows →</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════
+       CONTACT SECTION
+  ═══════════════════════════════════════ -->
+  <section class="contact-section" id="contact">
+    <div class="section-container">
+      <div class="section-label">— Get In Touch</div>
+      <h2 class="section-title centered">Let's Work Together</h2>
+      <p class="section-sub">Have a project in mind? I'd love to hear about it.</p>
+
+      <div class="contact-grid">
+        <div class="contact-info">
+          <div class="contact-item">
+            <span class="contact-icon">📍</span>
+            <div>
+              <strong>Location</strong>
+              <span>Nyeri, Kenya</span>
+            </div>
+          </div>
+          <div class="contact-item">
+            <span class="contact-icon">✉️</span>
+            <div>
+              <strong>Email</strong>
+              <span>ericmuturi23@gmail.com</span>
+            </div>
+          </div>
+          <div class="contact-item">
+            <span class="contact-icon">📞</span>
+            <div>
+              <strong>Phone</strong>
+              <span>+254 718205501</span>
+            </div>
+          </div>
+          <div class="social-links">
+            <a href="https://www.facebook.com/share/1Cb5VJeciM/" class="social-btn">Facebook</a>
+            <a href="https://x.com/kinky_rico256" class="social-btn">x</a>
+            <a href="#" class="social-btn">GitHub</a>
+            <a href="https://www.instagram.com/heir_reek?igsh=bm1oNmFjdmh4OHZ6" class="social-btn">Instagram</a>
+            <a href="https://wa.me/+254718205501" class="social-btn">whatsapp</a>
+          </div>
+        </div>
+
+        <form class="contact-form" id="contactForm">
+          <div class="form-row">
+            <div class="form-group">
+
+              <label>Full Name</label>
+              <input type="text" name="name" placeholder="Your name" required>
+            </div>
+            <div class="form-group">
+              <label>Email</label>
+              <input type="email" name="email" placeholder="your@email.com" required>
+            </div>
+          </div>
+          <div class="form-group">
+            <label>Phone Number</label>
+            <input type="tel" name="phone" placeholder="Your phone number" required>
+          </div>
+          <div class="form-group">
+            <label>Subject</label>
+            <input type="text" name="subject" placeholder="What's this about?">
+          </div>
+          <div class="form-group">
+            <label>Message</label>
+            <textarea name="message" rows="5" placeholder="Tell me about your project..." required></textarea>
+          </div>
+          <button type="submit" class="cta-primary full-width" id="submitBtn">
+            Send Message ✦
+          </button>
+          <div class="form-success" id="formSuccess" style="display:none;">
+            ✅ Message sent! I'll get back to you within 24 hours.
+          </div>
+          <div class="form-error" id="formError" style="display:none; color:#ff6b6b; text-align:center; margin-top:12px;">
+            
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════
+       FOOTER
+  ═══════════════════════════════════════ -->
+  <footer>
+    <div class="footer-inner">
+      <div class="logo-wrap">
+        <img src="./resources/riclogo2.png" alt="RIC" class="logo-ric-img"><span class="logo-studio">Creative Studio</span>
+      </div>
+      <span class="footer-copy">© 2026 RIC Creative Studio. All rights reserved.</span>
+   <a href="https://mkulimaai.web.app/" target="_blank" rel="noopener noreferrer" style="text-decoration: none !important; display: block;">
+  <div style="font-family: sans-serif; line-height: 1.2;">
+    <h1 style="margin: 0; color: white; font-size: 20px; font-weight: 800; font-style: italic; text-transform: uppercase; letter-spacing: -1px; display: flex; align-items: baseline;">
+      Mkulima 
+      <span style="color: #10b981; text-decoration: underline; text-underline-offset: 5px; text-decoration-thickness: 2px; margin-left: 6px;">
+        AI
+      </span>
+    </h1>
+    
+    <p style="margin: 2px 0 0 0; color: #6b7280; font-size: 9px; font-weight: 500; text-transform: uppercase; letter-spacing: 0.2em;">
+      Agronomy AI
+    </p>
+  </div>
+</a>
+      <!--<div class="footer-links">
+        <a href="/loginform/login.html">Login</a>
+        <a href="/signupform/signup.html">Sign Up</a>
+      </div>-->
+    </div>
+  </footer>
+
+  <script src="index.js"></script>
+</body>
+</html>
