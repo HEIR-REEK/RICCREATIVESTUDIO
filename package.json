@@ -1,0 +1,23 @@
+{
+  "name": "ric-creativestudio",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/HEIR-REEK/RICCREATIVESTUDIO.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/HEIR-REEK/RICCREATIVESTUDIO/issues"
+  },
+  "homepage": "https://github.com/HEIR-REEK/RICCREATIVESTUDIO#readme",
+  "devDependencies": {
+    "vite": "^8.2.1"
+  }
+}
