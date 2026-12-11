@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self' https://fonts.googleapis.com https://fonts.gstatic.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data:; script-src 'none'; frame-src 'none';">
+  <meta name="robots" content="noindex">
+  <title>Page not found | RIC Creative Studio</title>
+  <link rel="icon" type="image/png" sizes="32x32" href="/resources/favicon-32.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=DM+Sans:wght@400;500&display=swap" rel="stylesheet">
+  <!-- Absolute paths: this page is served at whatever URL was mistyped -->
+  <link rel="stylesheet" href="/index.css">
+  <style>
+    .nf {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 40px 20px;
+      gap: 18px;
+    }
+    .nf-code {
+      font-family: var(--font-head);
+      font-size: clamp(5rem, 18vw, 10rem);
+      font-weight: 800;
+      line-height: 1;
+      color: var(--accent);
+    }
+    .nf p { color: var(--muted); max-width: 420px; line-height: 1.7; }
+    .nf .cta-primary { margin-top: 12px; }
+  </style>
+</head>
+<body>
+  <main class="nf">
+    <a href="/" class="logo-wrap" style="text-decoration:none">
+      <img src="/resources/ric-logo-80.webp" alt="RIC" class="logo-ric-img" width="42" height="40"><span class="logo-studio">Creative Studio</span>
+    </a>
+    <div class="nf-code" aria-hidden="true">404</div>
+    <h1 class="section-title">Page not found</h1>
+    <p>The page you're looking for doesn't exist or has moved. Let's get you back on track.</p>
+    <a href="/" class="cta-primary">← Back to home</a>
+  </main>
+</body>
+</html>

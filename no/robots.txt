@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://riccreativestudio-2664a.web.app/sitemap.xml
