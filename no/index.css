@@ -587,6 +587,14 @@ nav.scrolled::before {
   color: var(--accent);
 }
 
+.about-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  align-items: center;
+  margin-top: 28px;
+}
+
 /* ════════════════════════════════════════════════════════
    SERVICES
 ════════════════════════════════════════════════════════ */
@@ -780,6 +788,26 @@ nav.scrolled::before {
 .contact-item div { display: flex; flex-direction: column; gap: 3px; }
 .contact-item strong { color: var(--white); font-size: 0.85rem; font-weight: 600; }
 .contact-item span  { color: var(--muted); font-size: 0.85rem; }
+
+.cv-links {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+.cv-links a {
+  color: var(--accent);
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.2s;
+}
+
+.cv-links a:hover {
+  color: var(--white);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
 
 .social-links {
   display: flex;
